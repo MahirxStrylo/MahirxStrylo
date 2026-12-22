@@ -11,76 +11,40 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MahirxStrylo?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories" />
+  <a href="mailto:strylo92@gmail.com">
+    <img src="https://img.shields.io/badge/Email-strylo92%40gmail.com-1D4ED8?style=flat-square&logo=gmail&logoColor=white" alt="Email strylo92@gmail.com" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-IoT%20%7C%20Full--Stack%20%7C%20Android-2563EB?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Active%20Since-2026-10B981?style=flat-square" alt="Active Since 2026" />
+  <a href="https://github.com/MahirxStrylo?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-MahirxStrylo-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-059669?style=flat-square" alt="Open to Collaborate" />
 </p>
 
 ---
 
-## About
+### Overview
 
-I build **connected hardware systems**, **backend APIs**, **web dashboards**, and **Android applications** — turning real-world engineering problems into end-to-end open-source projects.
+Developer focused on **IoT & embedded systems**, **full-stack web APIs**, and **native Android apps**. I enjoy turning hardware constraints and real-world problems into reliable, end-to-end software.
 
-- **IoT & Embedded:** ESP32 (FreeRTOS), SIM800L 2G GSM/GPRS, biomedical sensor acquisition, and low-bandwidth telemetry relays.
-- **Backend & Web:** FastAPI, Python, TypeScript, React, PostgreSQL / SQLite, and Docker.
-- **Mobile:** Native Android development with Kotlin and Jetpack Compose (Material 3).
-
----
-
-## Featured Projects
-
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Stack</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/MahirxStrylo/remote-patient-health-monitoring-system"><strong>remote-patient-health-monitoring-system</strong></a></td>
-      <td><code>Python</code> <code>TypeScript</code> <code>C++</code> <code>PostgreSQL</code> <code>Docker</code></td>
-      <td>Dual-database IoT Remote Patient Health Monitoring System for rural clinics using ESP32, SIM800L 2G GPRS, Cloudflare Worker TLS relay, FastAPI, and React.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/MahirxStrylo/AETHON-v1"><strong>AETHON-v1</strong></a></td>
-      <td><code>Kotlin</code> <code>Jetpack Compose</code> <code>Android</code></td>
-      <td>Adaptive Enhanced Technological Heuristic Operations Network — native Android application built with Material 3.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/MahirxStrylo/GTA-V-HUD-"><strong>GTA-V-HUD-</strong></a></td>
-      <td><code>Open Source</code></td>
-      <td>Work-in-progress open-source custom Car HUD project containing modular <code>MyHud</code> and <code>FuelSystem</code> components.</td>
-    </tr>
-  </tbody>
-</table>
+| Domain | Core Technologies |
+| :--- | :--- |
+| **Embedded & IoT** | `ESP32` · `FreeRTOS` · `C++` · `SIM800L 2G GSM/GPRS` · `Cloudflare Workers` |
+| **Backend & Web** | `Python` · `FastAPI` · `TypeScript` · `React` · `PostgreSQL` · `SQLite` |
+| **Mobile & Tooling** | `Kotlin` · `Jetpack Compose` · `Material 3` · `Docker` · `Git` |
 
 ---
 
-## Engineering Stack
+### Selected Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
-</p>
+| Project | Category | Summary |
+| :--- | :--- | :--- |
+| [**remote-patient-health-monitoring-system**](https://github.com/MahirxStrylo/remote-patient-health-monitoring-system) | IoT · Full-Stack | Dual-database rural clinic telehealth platform combining ESP32 + SIM800L 2G GPRS telemetry, a Cloudflare Worker TLS relay, FastAPI, PostgreSQL/SQLite, and React. |
+| [**AETHON-v1**](https://github.com/MahirxStrylo/AETHON-v1) | Android | Adaptive Enhanced Technological Heuristic Operations Network — native Android application built with Kotlin and Jetpack Compose (Material 3). |
+| [**GTA-V-HUD-**](https://github.com/MahirxStrylo/GTA-V-HUD-) | Open Source | Ongoing custom modular Car HUD project featuring `MyHud` and `FuelSystem` components. |
 
 ---
 
-<h2 align="center">GitHub Contributions</h2>
+### Contribution Activity
 
 <p align="center">
   <picture>
@@ -102,8 +66,7 @@ I build **connected hardware systems**, **backend APIs**, **web dashboards**, an
 
 ---
 
-<p align="center">
-  <a href="https://github.com/MahirxStrylo">
-    <img src="https://img.shields.io/badge/GitHub-MahirxStrylo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-</p>
+### Connect
+
+- **Email:** [strylo92@gmail.com](mailto:strylo92@gmail.com)
+- **GitHub:** [github.com/MahirxStrylo](https://github.com/MahirxStrylo)
