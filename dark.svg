@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="MahirxStrylo GitHub Profile — IoT &amp; Embedded Systems, Full-Stack, and Android Developer. Projects: remote-patient-health-monitoring-system (ESP32, SIM800L, FastAPI, React, PostgreSQL), AETHON-v1 (Kotlin, Jetpack Compose), and GTA-V-HUD- (Open-source Car HUD).">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="52%" stop-color="#07111F"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#22D3EE;#10B981;#7C3AED" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#10B981;#7C3AED;#22D3EE" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#7C3AED;#22D3EE;#10B981" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="82%" cy="18%" r="44%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow3" cx="68%" cy="92%" r="46%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridPat" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#F8FAFC" stroke-width="0.5" stroke-opacity="0.04"/>
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="10" y="10" width="1160" height="590" rx="22"/>
+    </clipPath>
+
+    <clipPath id="asciiClip">
+      <rect x="48" y="108" width="392" height="298" rx="14"/>
+    </clipPath>
+
+    <filter id="softShadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hdr-host { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 600; fill: #CBD5E1; letter-spacing: 0.4px; }
+    .hdr-nav { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #64748B; letter-spacing: 0.6px; }
+    .badge-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #34D399; letter-spacing: 0.8px; }
+    .sec-tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #22D3EE; letter-spacing: 1.8px; }
+    .ascii { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; fill: url(#asciiGrad); letter-spacing: 1.6px; }
+    .left-kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #22D3EE; letter-spacing: 2px; }
+    .left-title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 17px; font-weight: 700; fill: #F8FAFC; letter-spacing: 0.3px; }
+    .left-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #94A3B8; }
+    .prompt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #34D399; }
+    .prompt-cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #CBD5E1; }
+    .hero-name { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 36px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.5px; }
+    .role-line { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14.5px; font-weight: 600; fill: #67E8F9; letter-spacing: 0.3px; }
+    .meta-label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #22D3EE; letter-spacing: 1.2px; }
+    .meta-val { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #CBD5E1; }
+    .pill-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
+    .proj-name { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; fill: #F8FAFC; }
+    .proj-lang { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #22D3EE; letter-spacing: 0.4px; }
+    .proj-desc { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.8px; fill: #94A3B8; }
+    .foot-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.8px; fill: #64748B; letter-spacing: 1.2px; }
+  </style>
+
+  <!-- Outer Rounded Frame & Background Layers -->
+  <g clip-path="url(#frameClip)">
+    <rect x="10" y="10" width="1160" height="590" rx="22" fill="url(#bgGrad)"/>
+    <rect x="10" y="10" width="1160" height="590" fill="url(#glow1)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="10" y="10" width="1160" height="590" fill="url(#glow2)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="11s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="10" y="10" width="1160" height="590" fill="url(#glow3)"/>
+    <rect x="10" y="10" width="1160" height="590" fill="url(#gridPat)"/>
+
+    <!-- Terminal Chrome Header -->
+    <rect x="10" y="10" width="1160" height="44" fill="#0A1222" fill-opacity="0.88"/>
+    <line x1="10" y1="54" x2="1170" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Window Controls -->
+    <circle cx="38" cy="32" r="6" fill="#FF5F56"/>
+    <circle cx="58" cy="32" r="6" fill="#FFBD2E"/>
+    <circle cx="78" cy="32" r="6" fill="#27C93F"/>
+
+    <!-- Left Prompt Title -->
+    <text x="104" y="36" text-anchor="start" class="hdr-host">mahirxstrylo@github:~</text>
+
+    <!-- Decorative Centered Nav Tabs -->
+    <text x="590" y="36" text-anchor="middle" class="hdr-nav">overview    ·    systems    ·    projects    ·    stack</text>
+
+    <!-- Online Badge -->
+    <rect x="1044" y="20" width="98" height="24" rx="12" fill="#0F2922" stroke="#10B981" stroke-width="1" stroke-opacity="0.7"/>
+    <circle cx="1061" cy="32" r="3.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1102" y="36" text-anchor="middle" class="badge-txt">ONLINE</text>
+  </g>
+
+  <!-- Outer Animated Gradient Border -->
+  <rect x="10.5" y="10.5" width="1159" height="589" rx="22" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.58"/>
+
+  <!-- Subtle Floating Particles -->
+  <circle cx="110" cy="120" r="1.6" fill="#22D3EE" opacity="0.45"><animate attributeName="cy" values="120;110;120" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="11s" repeatCount="indefinite"/></circle>
+  <circle cx="395" cy="195" r="1.4" fill="#7C3AED" opacity="0.45"><animate attributeName="cy" values="195;185;195" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="13s" repeatCount="indefinite"/></circle>
+  <circle cx="78" cy="465" r="1.8" fill="#10B981" opacity="0.45"><animate attributeName="cy" values="465;455;465" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="15s" repeatCount="indefinite"/></circle>
+  <circle cx="430" cy="520" r="1.3" fill="#22D3EE" opacity="0.45"><animate attributeName="cy" values="520;510;520" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="12s" repeatCount="indefinite"/></circle>
+  <circle cx="560" cy="95" r="1.5" fill="#7C3AED" opacity="0.45"><animate attributeName="cy" values="95;85;95" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="1065" cy="130" r="1.7" fill="#10B981" opacity="0.45"><animate attributeName="cy" values="130;120;130" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="10s" repeatCount="indefinite"/></circle>
+  <circle cx="1120" cy="380" r="1.4" fill="#22D3EE" opacity="0.45"><animate attributeName="cy" values="380;370;380" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="16s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="558" r="1.5" fill="#7C3AED" opacity="0.45"><animate attributeName="cy" values="558;548;558" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.65;0.2" dur="13s" repeatCount="indefinite"/></circle>
+
+  <!-- ================= LEFT PANEL : VISUAL.MAP ================= -->
+  <g filter="url(#softShadow)">
+    <rect x="32" y="70" width="424" height="508" rx="18" fill="#0F172A" fill-opacity="0.52" stroke="#1E293B" stroke-width="1"/>
+    <rect x="32" y="70" width="424" height="508" rx="18" fill="url(#sheenGrad)"/>
+  </g>
+  <rect x="32.5" y="70.5" width="423" height="507" rx="18" fill="none" stroke="url(#accentGrad)" stroke-width="0.9" stroke-opacity="0.28"/>
+
+  <!-- Left Panel Header -->
+  <circle cx="56" cy="91" r="3.5" fill="#22D3EE"/>
+  <text x="68" y="95" class="sec-tag">VISUAL.MAP</text>
+  <text x="438" y="95" text-anchor="end" class="foot-txt">ASCII // VECTOR</text>
+
+  <!-- Portrait / Crest Sub-card -->
+  <rect x="48" y="108" width="392" height="298" rx="14" fill="#0B1325" fill-opacity="0.68" stroke="#283548" stroke-width="1"/>
+  <g clip-path="url(#asciiClip)">
+    <rect x="48" y="108" width="392" height="298" fill="url(#scanlines)"/>
+    <!-- Corner brackets -->
+    <path d="M 62 128 L 62 120 L 72 120 M 416 120 L 426 120 L 426 128 M 62 386 L 62 394 L 72 394 M 416 394 L 426 394 L 426 386"
+          fill="none" stroke="#22D3EE" stroke-width="1.3" stroke-opacity="0.55"/>
+
+    <!-- Centered ASCII Crest -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" dur="7s" repeatCount="indefinite"/>
+      <text x="244" y="132.0" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.55s" begin="0.25s" fill="freeze"/>                                       </text>
+      <text x="244" y="144.4" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.60s" begin="0.29s" fill="freeze"/>          ########@@@########          </text>
+      <text x="244" y="156.8" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.65s" begin="0.34s" fill="freeze"/>        ####. . . @@@ . . .####        </text>
+      <text x="244" y="169.2" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.70s" begin="0.39s" fill="freeze"/>      #### ::::::::::::::::: ####      </text>
+      <text x="244" y="181.6" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.55s" begin="0.43s" fill="freeze"/>    #### :::  . . . . . .  ::: ####    </text>
+      <text x="244" y="194.0" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.60s" begin="0.47s" fill="freeze"/>  ###. ::#@@#    . . .    #@@#:: .###  </text>
+      <text x="244" y="206.4" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.65s" begin="0.52s" fill="freeze"/> ## .::: #@@@##   . .   ##@@@# :::. ## </text>
+      <text x="244" y="218.8" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.70s" begin="0.56s" fill="freeze"/> ##.::   #@@@@@#   .   #@@@@@#   ::.## </text>
+      <text x="244" y="231.2" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.55s" begin="0.61s" fill="freeze"/> ## ::.  #@@##@@@#   #@@@##@@#  .:: ## </text>
+      <text x="244" y="243.6" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.60s" begin="0.66s" fill="freeze"/> ##.::   #@@# #@@@###@@@# #@@#   ::.## </text>
+      <text x="244" y="256.0" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.65s" begin="0.70s" fill="freeze"/> ##@@@@  #@@#   #@@@@@#   #@@#  @@@@## </text>
+      <text x="244" y="268.4" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.70s" begin="0.74s" fill="freeze"/> ##.::   #@@#    ##@##    #@@#   ::.## </text>
+      <text x="244" y="280.8" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.55s" begin="0.79s" fill="freeze"/> ## ::.  #@@#             #@@#  .:: ## </text>
+      <text x="244" y="293.2" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.60s" begin="0.83s" fill="freeze"/> ##.::   #@@#  . . . . .  #@@#   ::.## </text>
+      <text x="244" y="305.6" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.65s" begin="0.88s" fill="freeze"/> ## .::: #@@#   . . . .   #@@# :::. ## </text>
+      <text x="244" y="318.0" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.70s" begin="0.92s" fill="freeze"/>  ###. ::#@@#  . . . . .  #@@#:: .###  </text>
+      <text x="244" y="330.4" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.55s" begin="0.97s" fill="freeze"/>    #### :::  . . . . . .  ::: ####    </text>
+      <text x="244" y="342.8" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.60s" begin="1.02s" fill="freeze"/>      #### ::::::::::::::::: ####      </text>
+      <text x="244" y="355.2" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.65s" begin="1.06s" fill="freeze"/>        ####. . . @@@ . . .####        </text>
+      <text x="244" y="367.6" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.70s" begin="1.10s" fill="freeze"/>          ########@@@########          </text>
+      <text x="244" y="380.0" text-anchor="middle" xml:space="preserve" class="ascii" opacity="1"><animate attributeName="opacity" values="0.18;1;0.92;1" dur="0.55s" begin="1.15s" fill="freeze"/>                                       </text>
+    </g>
+
+    <!-- Subtle Horizontal Scanline -->
+    <rect x="48" y="108" width="392" height="26" fill="url(#scanGrad)">
+      <animate attributeName="y" values="82;406" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Left Identity Block (Centered) -->
+  <text x="244" y="438" text-anchor="middle" class="left-kicker">[ ENGINEERING PROFILE ]</text>
+  <text x="244" y="468" text-anchor="middle" class="left-title">IoT  ·  Full-Stack  ·  Android</text>
+  <text x="244" y="492" text-anchor="middle" class="left-sub">Building connected hardware, APIs &amp; mobile apps</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="514" x2="400" y2="514" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Left Command Prompt Pill -->
+  <rect x="74" y="528" width="340" height="32" rx="9" fill="#0B1325" fill-opacity="0.85" stroke="#283548" stroke-width="1"/>
+  <text x="238" y="548" text-anchor="middle" class="prompt">~/mahirxstrylo $ <tspan class="prompt-cmd">build --ship</tspan></text>
+  <rect x="342" y="537" width="7" height="14" rx="1" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ================= RIGHT PANEL : SYSTEM.INFO ================= -->
+  <g filter="url(#softShadow)">
+    <rect x="472" y="70" width="676" height="508" rx="18" fill="#0F172A" fill-opacity="0.52" stroke="#1E293B" stroke-width="1"/>
+    <rect x="472" y="70" width="676" height="508" rx="18" fill="url(#sheenGrad)"/>
+  </g>
+  <rect x="472.5" y="70.5" width="675" height="507" rx="18" fill="none" stroke="url(#accentGrad)" stroke-width="0.9" stroke-opacity="0.28"/>
+
+  <!-- Right Panel Header -->
+  <circle cx="496" cy="91" r="3.5" fill="#10B981"/>
+  <text x="508" y="95" class="sec-tag">SYSTEM.INFO</text>
+  <text x="1124" y="95" text-anchor="end" class="foot-txt">mahirxstrylo@github:~$ ./profile.sh</text>
+  <line x1="496" y1="106" x2="1124" y2="106" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Name & Rotating Role -->
+  <g>
+    <text x="496" y="140" class="hero-name">MahirxStrylo</text>
+    <!-- Accent underline bar -->
+    <rect x="496" y="176" width="128" height="2.5" rx="1.25" fill="url(#accentGrad)"/>
+      <text x="496" y="164" class="role-line" opacity="0"><animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.28;0.33;0.66;0.95;0.99;1" dur="12s" repeatCount="indefinite"/>IoT &amp; Embedded Systems Developer</text>
+      <text x="496" y="164" class="role-line" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.31;0.36;0.61;0.66;0.99;1" dur="12s" repeatCount="indefinite"/>Full-Stack Developer</text>
+      <text x="496" y="164" class="role-line" opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.64;0.69;0.94;0.99;1;1" dur="12s" repeatCount="indefinite"/>Android Developer (Kotlin &amp; Compose)</text>
+  </g>
+
+  <!-- Profile Info Grid (Right-aligned labels -> Left-aligned values) -->
+    <g opacity="1"><animate attributeName="opacity" values="0.25;1" dur="0.45s" begin="0.45s" fill="freeze"/><text x="580" y="200" text-anchor="end" class="meta-label">HANDLE</text><text x="598" y="200" class="meta-val">@MahirxStrylo</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.25;1" dur="0.45s" begin="0.55s" fill="freeze"/><text x="580" y="224" text-anchor="end" class="meta-label">FOCUS</text><text x="598" y="224" class="meta-val">IoT Systems  ·  Backend APIs  ·  Web  ·  Android</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.25;1" dur="0.45s" begin="0.65s" fill="freeze"/><text x="580" y="248" text-anchor="end" class="meta-label">BUILDING</text><text x="598" y="248" class="meta-val">ESP32 Telehealth Platform  ·  Kotlin/Compose Apps</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.25;1" dur="0.45s" begin="0.75s" fill="freeze"/><text x="580" y="272" text-anchor="end" class="meta-label">GITHUB</text><text x="598" y="272" class="meta-val">github.com/MahirxStrylo</text></g>
+
+  <!-- Stack Section -->
+  <text x="496" y="298" class="sec-tag">CORE STACK</text>
+  <line x1="590" y1="294" x2="1124" y2="294" stroke="#1E293B" stroke-width="1"/>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="0.70s" fill="freeze"/><rect x="496" y="310" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="511" cy="324" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.70s" repeatCount="indefinite"/></circle><text x="559.0" y="328" text-anchor="middle" class="pill-text">Python</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="0.75s" fill="freeze"/><rect x="622" y="310" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="637" cy="324" r="3.2" fill="#10B981"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.75s" repeatCount="indefinite"/></circle><text x="685.0" y="328" text-anchor="middle" class="pill-text">FastAPI</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="0.80s" fill="freeze"/><rect x="748" y="310" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="763" cy="324" r="3.2" fill="#7C3AED"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.80s" repeatCount="indefinite"/></circle><text x="811.0" y="328" text-anchor="middle" class="pill-text">TypeScript</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="0.85s" fill="freeze"/><rect x="874" y="310" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="889" cy="324" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.85s" repeatCount="indefinite"/></circle><text x="937.0" y="328" text-anchor="middle" class="pill-text">React</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="0.90s" fill="freeze"/><rect x="1000" y="310" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="1015" cy="324" r="3.2" fill="#7C3AED"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.90s" repeatCount="indefinite"/></circle><text x="1063.0" y="328" text-anchor="middle" class="pill-text">C++</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="0.95s" fill="freeze"/><rect x="496" y="345" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="511" cy="359" r="3.2" fill="#7C3AED"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.95s" repeatCount="indefinite"/></circle><text x="559.0" y="363" text-anchor="middle" class="pill-text">Kotlin</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="1.00s" fill="freeze"/><rect x="622" y="345" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="637" cy="359" r="3.2" fill="#10B981"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.00s" repeatCount="indefinite"/></circle><text x="685.0" y="363" text-anchor="middle" class="pill-text">Compose</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="1.05s" fill="freeze"/><rect x="748" y="345" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="763" cy="359" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.05s" repeatCount="indefinite"/></circle><text x="811.0" y="363" text-anchor="middle" class="pill-text">ESP32</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="1.10s" fill="freeze"/><rect x="874" y="345" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="889" cy="359" r="3.2" fill="#7C3AED"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.10s" repeatCount="indefinite"/></circle><text x="937.0" y="363" text-anchor="middle" class="pill-text">PostgreSQL</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.38s" begin="1.15s" fill="freeze"/><rect x="1000" y="345" width="116" height="28" rx="8" fill="#0E1A30" fill-opacity="0.85" stroke="#283548" stroke-width="1"/><circle cx="1015" cy="359" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.15s" repeatCount="indefinite"/></circle><text x="1063.0" y="363" text-anchor="middle" class="pill-text">Docker</text></g>
+
+  <!-- Projects Section -->
+  <text x="496" y="391" class="sec-tag">SELECTED PROJECTS</text>
+  <line x1="650" y1="387" x2="1124" y2="387" stroke="#1E293B" stroke-width="1"/>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.45s" begin="1.05s" fill="freeze"/><rect x="496" y="402" width="628" height="44" rx="10" fill="#0B1325" fill-opacity="0.68" stroke="#1E293B" stroke-width="1"/><rect x="496" y="411" width="3" height="26" rx="1.5" fill="#10B981" opacity="0.9"/><text x="512" y="420" class="proj-name">remote-patient-health-monitoring-system</text><text x="1110" y="420" text-anchor="end" class="proj-lang">Python · TS · C++</text><text x="512" y="436" class="proj-desc">ESP32 + SIM800L 2G GPRS telehealth with FastAPI, PostgreSQL &amp; React</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.45s" begin="1.17s" fill="freeze"/><rect x="496" y="453" width="628" height="44" rx="10" fill="#0B1325" fill-opacity="0.68" stroke="#1E293B" stroke-width="1"/><rect x="496" y="462" width="3" height="26" rx="1.5" fill="#7C3AED" opacity="0.9"/><text x="512" y="471" class="proj-name">AETHON-v1</text><text x="1110" y="471" text-anchor="end" class="proj-lang">Kotlin · Compose</text><text x="512" y="487" class="proj-desc">Adaptive Enhanced Technological Heuristic Operations Network (Android)</text></g>
+    <g opacity="1"><animate attributeName="opacity" values="0.3;1" dur="0.45s" begin="1.29s" fill="freeze"/><rect x="496" y="504" width="628" height="44" rx="10" fill="#0B1325" fill-opacity="0.68" stroke="#1E293B" stroke-width="1"/><rect x="496" y="513" width="3" height="26" rx="1.5" fill="#22D3EE" opacity="0.9"/><text x="512" y="522" class="proj-name">GTA-V-HUD-</text><text x="1110" y="522" text-anchor="end" class="proj-lang">Open Source</text><text x="512" y="538" class="proj-desc">Custom Car HUD project with MyHud &amp; FuelSystem modules</text></g>
+
+  <!-- Right Panel Footer -->
+  <text x="496" y="566" class="foot-txt">OPEN SOURCE  ·  GITHUB.COM/MAHIRXSTRYLO</text>
+  <text x="1124" y="566" text-anchor="end" class="foot-txt">ACTIVE SINCE 2026</text>
+</svg>
